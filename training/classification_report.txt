@@ -1,0 +1,19 @@
+Rice Leaf Disease Classification Report
+==================================================
+
+Model: MobileNetV2 Transfer Learning
+Image Size: 224x224
+Classes: ['Bacterial Leaf Blight', 'Brown Spot', 'Healthy Rice Leaf', 'Leaf Blast', 'Leaf Scald', 'Sheath Blight']
+
+                       precision    recall  f1-score   support
+
+Bacterial Leaf Blight       0.78      0.85      0.82       128
+           Brown Spot       0.82      0.97      0.89       130
+    Healthy Rice Leaf       0.95      0.95      0.95       131
+           Leaf Blast       0.82      0.66      0.73       127
+           Leaf Scald       0.85      0.88      0.87       126
+        Sheath Blight       0.97      0.86      0.91       127
+
+             accuracy                           0.86       769
+            macro avg       0.87      0.86      0.86       769
+         weighted avg       0.87      0.86      0.86       769

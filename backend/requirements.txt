@@ -1,0 +1,34 @@
+# Rice Plant Disease Detection - Backend Requirements
+# Python 3.13+
+
+# FastAPI and server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# TensorFlow for ML model (compatible with Python 3.13)
+tensorflow>=2.20.0
+
+# Image processing (compatible with Python 3.13)
+Pillow>=10.4.0
+
+# Data science
+numpy>=1.26.0
+scikit-learn>=1.4.0
+
+# CORS
+starlette>=0.35.1
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Logging
+python-json-logger>=2.0.7
+
+# Pydantic (included with fastapi but explicit for version)
+pydantic>=2.5.3
+
+# For development and testing
+pytest>=7.4.4
+httpx>=0.26.0
+

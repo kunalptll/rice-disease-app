@@ -1,0 +1,21 @@
+# Rice Plant Disease Detection - Training Requirements
+# Python 3.10+
+
+# TensorFlow for ML model
+tensorflow==2.15.0
+
+# Image processing
+Pillow==10.2.0
+
+# Data science
+numpy==1.26.3
+scikit-learn==1.4.0
+matplotlib==3.8.2
+seaborn==0.13.1
+
+# Utilities
+python-dotenv==1.0.0
+
+# Logging
+python-json-logger==2.0.7
+
